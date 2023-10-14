@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "node-fetch": "^3.3.2",
     "styled-components": "^6.0.9"
   }
 }
